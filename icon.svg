@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      rect { display: none }
+      g { transform: translate(17.6px, 0) scale(1.024) }
+    }
+  </style>
+  <rect width="128" height="128" fill="#07070a"/>
+  <g transform="translate(31.97 20) scale(.704)">
+    <path fill="#3dd1d8" fill-rule="evenodd" d="M2.3 3 H89 L76.5 17 H54.3 V80 L12.5 121.7 H7 L2.3 117 Z M18 17 H38.2 V76 L18 96.2 Z"/>
+  </g>
+</svg>
